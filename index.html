@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SIA Webservices | NFC Standees, Web & App Design</title>
+<meta name="description" content="NFC standees, websites, apps, video editing and social media for businesses. Tap, connect, grow.">
+<meta name="theme-color" content="#000000">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header class="hero">
+    <!-- Logo: white SIA with gold NFC waves. Replace with <img src="logo.png"> if you have a final logo -->
+    <svg class="logo" viewBox="0 0 232 110" role="img" aria-label="SIA NFC Products and Web Services">
+      <text x="97" y="68" text-anchor="middle" class="l-main">SIA</text>
+      <g class="l-waves" transform="translate(-3 0)"><path d="M162 33a14 14 0 0 1 0 24"/><path d="M171 25a26 26 0 0 1 0 40"/><path d="M180 17a38 38 0 0 1 0 56"/></g>
+      <text x="116" y="97" text-anchor="middle" class="l-sub">NFC PRODUCTS &amp; WEB SERVICES</text>
+    </svg>
+    <h1 class="sr">SIA Webservices</h1>
+    <p class="headline">Tap. Connect. <em>Grow.</em></p>
+    <p class="tag">NFC standees, websites, apps, video editing and social media for businesses.</p>
+    <button class="save" id="saveBtn">Save contact</button>
+  </header>
+
+  <section aria-labelledby="h-connect">
+    <h2 id="h-connect">Connect with us</h2>
+    <div class="links" id="links"></div>
+  </section>
+
+  <section class="demo" aria-labelledby="h-demo">
+    <h2 id="h-demo">One tap. Your business opens.</h2>
+    <div class="stage" aria-hidden="true">
+      <div class="standee"><svg viewBox="0 0 40 40"><g class="l-waves"><path d="M16 14a8 8 0 0 1 0 12"/><path d="M21 9a15 15 0 0 1 0 22"/><path d="M26 4a22 22 0 0 1 0 32"/></g></svg><i></i></div>
+      <div class="ring"></div><div class="ring r2"></div>
+      <div class="phone"><b></b></div>
+    </div>
+    <p class="note">Customers tap the standee with their phone. No app, no typing. Your menu, reviews or Instagram open instantly.</p>
+  </section>
+
+  <section id="work" aria-labelledby="h-work">
+    <h2 id="h-work">NFC standees we have delivered</h2>
+    <div class="grid work" id="work-grid"></div>
+  </section>
+
+  <section id="custom" aria-labelledby="h-pack">
+    <h2 id="h-pack">Get your customized standee</h2>
+    <p class="note">Tell us what your customers should open when they tap. We add your branding, program the chip and deliver it.</p>
+    <div class="chips" id="chips"></div>
+    <a class="cta big" id="customCta" target="_blank" rel="noopener">Get your customized standee</a>
+  </section>
+
+  <section aria-labelledby="h-how">
+    <h2 id="h-how">How it works</h2>
+    <ol class="steps" id="steps"></ol>
+  </section>
+
+  <section id="contact" aria-labelledby="h-form">
+    <h2 id="h-form">Tell us about your business</h2>
+    <form id="form">
+      <input name="name" placeholder="Your name" required autocomplete="name">
+      <input name="biz" placeholder="Business name" required>
+      <select name="svc" id="svc" aria-label="What do you need"></select>
+      <textarea name="msg" rows="3" placeholder="Anything we should know?"></textarea>
+      <button class="cta" type="submit">Send on WhatsApp</button>
+    </form>
+  </section>
+</main>
+
+<footer>
+  <h2>About us</h2>
+  <p>SIA Webservices is a small team that builds NFC standees and digital work for local businesses: websites, apps, video editing and social media. We handle design, setup and delivery, so your customers can reach you with one tap.</p>
+  <div class="team" id="team"></div>
+  <nav id="foot-links"></nav>
+  <small>&copy; <span id="yr"></span> SIA Webservices. All rights reserved.</small>
+</footer>
+
+<div class="float">
+  <button id="shareBtn" aria-label="Share this page"><svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 10.6l6.8-4M8.6 13.4l6.8 4"/></svg></button>
+  <a id="waFloat" class="wa" aria-label="Chat on WhatsApp" target="_blank" rel="noopener"></a>
+</div>
+
+<dialog id="cat" class="cat"><button class="x" id="catX" aria-label="Close">&times;</button><div id="catBody"></div></dialog>
+<dialog id="pop"><button class="x" id="popX" aria-label="Close">&times;</button><div id="popBody"></div></dialog>
+<script src="script.js"></script>
+</body>
+</html>
